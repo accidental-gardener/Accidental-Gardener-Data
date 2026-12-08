@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updated": "2026-11-20",
+ "version": 9,
+ "updated": "2026-12-08",
  "plants": [
   {
    "id": "tomato",
@@ -12606,7 +12606,20 @@
    "companions": [
     "carrot",
     "beetroot",
-    "lettuce"
+    "lettuce",
+    "strawberry",
+    "chard",
+    "parsnip",
+    "cabbage",
+    "kale",
+    "broccoli",
+    "psb",
+    "cauliflower",
+    "sprouts",
+    "swede",
+    "turnip",
+    "kohlrabi",
+    "pakchoi"
    ],
    "avoid": [
     "pea",
@@ -12639,20 +12652,24 @@
      ],
      "steps": [
       "Fork over the bed, pull out weeds and work in a bucket of compost per square metre.",
-      "Push sets into the soil so just the tip shows.",
+      "Gently push each set into the soil so just the tip shows. Don't screw them in.",
       "Space them 10 cm apart in rows 30 cm apart.",
       "Water in well, even if rain is forecast. It settles the soil around the roots."
      ],
-     "layout": "Rows 30 cm apart with plants 10 cm apart along each row."
+     "layout": "Neat rows across the bed. A row of onions makes a good border next to carrots."
     },
     "harden": null,
     "plantOut": null,
     "care": [
+     "Check for a few weeks after planting and push back any that birds pull up.",
+     "Hand weed carefully. Onions hate competition.",
+     "Snap off any flower stalks that appear. Those onions won't store, so use them first.",
      "Only needs watering in long dry spells.",
      "Keep the bed weeded, especially while plants are small."
     ],
     "harvest": [
-     "Lift when the leaves fall over and dry in the sun."
+     "When the leaves flop over and turn yellow, lift them and leave them to dry in the sun for a week.",
+     "Red onions don't keep as long as brown ones. Store in nets somewhere cool and airy and use them by early winter."
     ],
     "seedSaving": {
      "difficulty": "Hard",

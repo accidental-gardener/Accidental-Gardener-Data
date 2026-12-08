@@ -5,8 +5,8 @@ templates below; plant-specific advice is written per plant.
 """
 import json, sys
 
-VERSION = 8
-UPDATED = "2026-11-20"
+VERSION = 9
+UPDATED = "2026-12-08"
 PLANTS = []
 
 
@@ -1343,10 +1343,16 @@ P("nzspinach", "New Zealand spinach", "🍃", "VEG", "OTHER", 60, 16, sowIndoors
   harvest=["Pick the young tips regularly through summer."])
 
 P("redonion", "Red onion", "🧅", "VEG", "ALLIUM", 120, 4, directWeeksAfter=-4, frostHardy=True, water="LOW",
-  feed="LOW", planted=True, companions=["carrot", "beetroot", "lettuce"], avoid=LEGUMES,
-  tip="Heat-treated sets are less likely to bolt.", depth="just the tip showing", space=10, row=30,
-  planting=["Push sets into the soil so just the tip shows.", "Space them 10 cm apart in rows 30 cm apart."],
-  harvest=["Lift when the leaves fall over and dry in the sun."])
+  feed="LOW", planted=True, companions=["carrot", "beetroot", "lettuce", "strawberry", "chard", "parsnip"] + BRASSICAS,
+  avoid=LEGUMES, tip="Heat-treated sets are less likely to bolt.", depth="just the tip showing", space=10, row=30,
+  planting=["Gently push each set into the soil so just the tip shows. Don't screw them in.",
+            "Space them 10 cm apart in rows 30 cm apart."],
+  layout="Neat rows across the bed. A row of onions makes a good border next to carrots.",
+  care=["Check for a few weeks after planting and push back any that birds pull up.",
+        "Hand weed carefully. Onions hate competition.",
+        "Snap off any flower stalks that appear. Those onions won't store, so use them first."],
+  harvest=["When the leaves flop over and turn yellow, lift them and leave them to dry in the sun for a week.",
+           "Red onions don't keep as long as brown ones. Store in nets somewhere cool and airy and use them by early winter."])
 
 P("elephantgarlic", "Elephant garlic", "🧄", "VEG", "ALLIUM", 270, 3, fixedSow=[10, 15], frostHardy=True,
   tunnel="OUTDOOR", water="LOW", feed="LOW", planted=True, avoid=LEGUMES, tip="Huge mild cloves. Great roasted.",
